@@ -2126,7 +2126,9 @@
 101-efsane.shop
 101-eozel.xyz
 101-extra-alisveris-indirim-mobil-online-tr.alisveris.me
+101-extra-alisveris-mobil-cep-tr.giris-mobilde.online
 101-extra-alisveris-mobilde-bugune-ozel-sepet.sponsorum.site
+101-extra-bugun-icin-gecerli-alisveris-indirimi-mobil.search-tr.online
 101-extra-bugune-ozel-alisveris-sepet-indirim-cepte-tr.trendvs.online
 101-extra-bugune-ozel-alisveris-shop-indirimleri-tr.bilgi-cepte-shop.online
 101-extra-bugune-ozel-alisveris-tr.bilcep.online
@@ -2210,6 +2212,7 @@
 101-extra-online-alisveris-sadece-bugun-indirim.cepselci.site
 101-extra-online-bugune-ozel-mobil-indirim-sepeti-tr.trend-burada-tr.online
 101-extra-online-bugune-ozel-sepette-indirim-asliveris-cep-tr.sepetteal.online
+101-extra-online-mobil-alisveris-indirimi-tr.boy040563.site
 101-extra-online-mobil-sadece-bugune-ozel-firsatlar.online-trend.online
 101-extra-online-ozel-alisveris-indirim-tr.alisveris.top
 101-extra-online-ozel-firsatlar-mobil-sepet-tr.bilgi-ver.online
@@ -2267,6 +2270,7 @@
 101-extra-sadece-bugune-ozel-mobil-alisveris-indirimleri-tr.sepetra-tr.online
 101-extra-sadece-bugune-ozel-mobil-alisveris-sepet-tr.max-shop-tr.online
 101-extra-sadece-bugune-ozel-mobil-alisveris.siparisvar.top
+101-extra-sadece-bugune-ozel-mobil-cep-tr.siparis.top
 101-extra-sadece-bugune-ozel-mobil-firsat-indirimleri-tr.trendceps.online
 101-extra-sadece-bugune-ozel-mobil-indirim-sepeti-shop-tr.avantajshop.online
 101-extra-sadece-bugune-ozel-mobil-indirim-sepeti-tr.eticaret-mobil.online
@@ -2428,6 +2432,9 @@
 101-mayisozelfirsat.online
 101-mayisson.com
 101-mayissongun.com
+101-mobil-alisveris-online-tr.kasim-ozel.online
+101-mobil-alisveris-sadece-bugune-ozel-tr.meraz441.me
+101-mobil-alisvers-online-ozel-tr.sponsorda.online
 101-mobil-bugune-ozel-alisveris-sepeti-indirim-mobilde-tr.sepetimde.online
 101-mobil-bugune-ozel-extra-indiriml.shopping-tr.online
 101-mobil-bugune-ozel-indirim-sadece-online-alisveris-tr.extramarket.online
@@ -167807,6 +167814,7 @@ fentris.org
 fentrov.best
 fenulora.com
 fenulqora.com
+fenvatru.cfd
 fenvefizikdusunceler.xyz
 fenzor.com
 feodosh.hopto.org
