@@ -1,0 +1,43 @@
+
+name: SGB API Connectivity Check
+
+on:
+  schedule:
+    - cron: "30 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-api:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Test SGB API
+        run: |
+          python3 - <<'PY'
+          import json
+          from urllib.request import Request, urlopen
+
+          url = "https://siberguvenlik.gov.tr/api/address/index?type=url&page=1&per-page=10"
+
+          request = Request(
+              url,
+              headers={"User-Agent": "SGB-EDL-Connectivity-Check"}
+          )
+
+          print("Testing SGB API...")
+
+          with urlopen(request, timeout=30) as response:
+              data = json.load(response)
+
+              print("HTTP Status:", response.status)
+              print("Total Records:", data.get("totalCount"))
+              print("Returned Records:", data.get("count"))
+
+              if not isinstance(data.get("models"), list):
+                  raise RuntimeError("Invalid API response")
+
+          print("SGB API ACCESS SUCCESSFUL")
+          PY
