@@ -13,6 +13,14 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - name: Check API connectivity
+        run: |
+          echo "Runner public IP:"
+          curl -s https://api.ipify.org
+          echo
+          echo "Testing SGB API:"
+          curl -v --connect-timeout 20 "https://siberguvenlik.gov.tr/api/address/index?type=url&page=1&per-page=10"
+          
       - name: Checkout repository
         uses: actions/checkout@v5
 
