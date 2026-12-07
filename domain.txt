@@ -20229,7 +20229,6 @@
 76ozelworld.com
 76ozelyapkredi.com
 76qbgw6i.duckdns.org
-76s5r7pge.duckdns.org
 76stwjwjolmfyjwh50k2qdi.ddns.net
 76tcross-giris.com
 76tguy6hh6tgftrt7tg.su
@@ -165827,7 +165826,9 @@ facebook-login-error.com.ph
 facebook-login-facebook-access-secure.ph
 facebook-login-facebook-web-fast-secure.ph
 facebook-login-facebook-web-secure-checkfast.ph
+facebook-login-facebook-web-secure-fast.ph
 facebook-login-facebook-web-verify-now.ph
+facebook-login-facebook-web-win-secure-now.ph
 facebook-login-facebook-web-win.ph
 facebook-login-facebook-win-reward-fast.ph
 facebook-login-facebook-win-webnew.ph
@@ -262722,6 +262723,7 @@ kifales.ru
 kifanoro.store
 kifch.ddns.net
 kiftpuseridsfryiri.ddns.net
+kifulidicac.online
 kig0hgd0.duckdns.org
 kigalicommunicationassociates.com
 kigili.store
@@ -272731,7 +272733,6 @@ l3d1.pp.ru
 l3f84a6a.duckdns.org
 l3hl653282lhh3l2.mytunnel.org
 l3lop3m.duckdns.org
-l3naah0y.duckdns.org
 l3qkhgxe.duckdns.org
 l3rcls.duckdns.org
 l3re73sn8l5h4nhehds.udp64.de
@@ -304332,7 +304333,6 @@ ndisakdfsfadadsdodasda.blogspot.com
 ndisakdodakdala.blogspot.com
 ndissalmasdiama.blogspot.com
 ndisxakadjdaodaos.blogspot.com
-nditm528.duckdns.org
 ndixrndvuestr.blogspot.com
 ndj8khk9x.duckdns.org
 ndjqwejqwdsk.net
@@ -315220,7 +315220,6 @@ oguzhanyaylalininallahiniskeyimm.com
 oguzkaanerdogdu.com.tr
 ogwcwi.top
 ogxhafpsj.com
-ogxtcdfkrf.duckdns.org
 ogyarvakfi.com.tr
 ogyhr.es
 ogylipympvy.blasters.biz
@@ -429701,6 +429700,7 @@ uludagerikli.xyz
 ululink.click
 uluorta.net
 ulusal-cumhurbaskanligi.com
+ulusal-iade24.org
 ulusalbakisim.com
 ulusalbirim.com
 ulusalbnb.cloud
@@ -446442,6 +446442,7 @@ web-internet-online-digital.com
 web-intstallegiris-portal.tk
 web-investing.my-homeip.com
 web-is-ekrani-2025.site
+web-isiticisiparislerim.duckdns.org
 web-islem-basvuru-degerlendirme.life
 web-islem-sayfasi.com
 web-islem-sonucla.me
@@ -467241,7 +467242,6 @@ y8azgpgk.duckdns.org
 y8b4g3.duckdns.org
 y8buxou0w.duckdns.org
 y8e9k8sko.duckdns.org
-y8gil9ba4.duckdns.org
 y8gv5vq432c8y0k.ddns.net
 y8gy540.duckdns.org
 y8igt7.duckdns.org
