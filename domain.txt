@@ -43158,6 +43158,7 @@ aktuelcebindecom.com
 aktuelcep.cfd
 aktuelceple.biz.tr
 aktuelceple.com.tr
+aktuelceple.info.tr
 aktuelceple.net.tr
 aktuelceple.org.tr
 aktuelceple.tv.tr
@@ -59474,6 +59475,7 @@ avsgroupfilo.online
 avsgroupfilom.online
 avsgroupgo.online
 avsgroupgocar.online
+avsgrouphemenkirala.online
 avsgroupkirala.com
 avsgroupkirala.online
 avsgrouprent.com
@@ -65251,7 +65253,6 @@ basvurfrst.com.tr
 basvurfrst.online
 basvurfrst.xyz
 basvurgarden.duckdns.org
-basvurgardens.duckdns.org
 basvurgecisyapisleme.online
 basvurgiris.xyz
 basvurgirisbilgiler.xyz
@@ -102287,7 +102288,6 @@ cebindetrink.digital
 cebindeyapi.click
 cebindeziraatbankasi.com
 cebineozel.online
-cebini-mutlu-eden-destekcin-hep-bizdik.com
 cebinizde-sepet.online
 cebinizdedenizfirsatin.online
 cebinizdehediyeniz.com
@@ -145727,7 +145727,6 @@ e-transfer-sistemi.online
 e-transfert-virement.duckdns.org
 e-trdestekpandemi.com
 e-trdestekvatandaskredi.com
-e-trensy.xyz
 e-trguvenliodeme.sa.com
 e-trnverqi.net
 e-trodeme.sa.com
@@ -199473,7 +199472,6 @@ guzide-hayatin-en-derin-zamaninden-gorup-alacaksin.com
 guzkampanyamiz.site
 guzkampanyamiz1.site
 guzkampanyamiz2.site
-guzkampanyamiz4.site
 guzleunlr.click
 guzlgnlergergldi.shop
 guzlykleme.22web.org
@@ -269085,6 +269083,7 @@ kocotofilo.net
 kocotokiralama.online
 kocotomobil.com
 kocotomonlineodeme.com
+kocotorentcars.com
 kocotorezervasyon.com
 kocotorezervasyon.net
 kocplatform-set.com
@@ -321397,6 +321396,7 @@ online-sepetin-siparis-65.sbs
 online-sepetin.com.tr
 online-sepetiniz-guvende-15.sbs
 online-sepetiniz-guvende-25.sbs
+online-sepetiniz-guvende-35.sbs
 online-sepette.com.tr
 online-septler-aktif.pro
 online-servis-hizmeti.com
@@ -335499,7 +335499,6 @@ parteners-girteka.top
 parthait.com
 parti-kampanya.fun
 parti-kampanyasi.online
-parti100olasifirsatislemenu.com
 partialemi.com
 partialintermittent.top
 partiallyplace.top
@@ -362863,6 +362862,7 @@ rndevunuhzlgerceklestrrrrrrr.net
 rndevunuzzslasdsddnsh.net
 rndevunvigovtr.blogspot.com
 rndevusorgunvi.net
+rndevutvturkk.com
 rndevuuhzmtleriim.com
 rndevuuhzmtlerim.com
 rndevuvar.net
@@ -370088,6 +370088,7 @@ sahibinden.ilan-tedarik.com
 sahibinden.ilan-ticaret.com.tr
 sahibinden.ilan-urun-ode.com.tr
 sahibinden.ilan-urun.com.tr
+sahibinden.ilan-webde.com
 sahibinden.ilan.com.co
 sahibinden.ilan.com.de
 sahibinden.ilan.com.se
@@ -385803,7 +385804,6 @@ simdiglobalmobilbancekampanyasi.tech
 simdiglobalmobilkampanyasi.site
 simdigurdunmu.b-cdn.net
 simdiguvenleal.top
-simdihaftasonunaozellndlrmvadefarksiz.com
 simdihalletkampanyasi.com
 simdihalletkampanyasi.xyz
 simdihayatdenizde.net
@@ -423295,6 +423295,8 @@ trendyol.online-satis.com.tr
 trendyol.online-sepetin-siparis-15.sbs
 trendyol.online-sepetin-siparis-25.sbs
 trendyol.online-sepetin-siparis-35.sbs
+trendyol.online-sepetiniz-guvende-15.sbs
+trendyol.online-sepetiniz-guvende-25.sbs
 trendyol.online-servisim.com.tr
 trendyol.online-store.top
 trendyol.order38131.shop
@@ -444945,6 +444947,7 @@ vevrgihizxlivergodeme.net
 vevrgiodemeler.net
 vevsavaysy.net
 vevvvvvefvg.online
+vewatys.opik.net
 vewcokbfxv.duckdns.org
 vewebetrew1.website
 vewegesat1.website
